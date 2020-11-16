@@ -1,8 +1,5 @@
-# External
-
-# Registered Customer
-
-## Institutional Customer
-
-## Individual Customer
+- External
+- Registered Customer
+  - Institutional Customer
+  - Individual Customer
 
