@@ -1,6 +1,5 @@
 | Term | Description |
 | - | - |
-
 | Appointment Suggestion | Created by going to the scheduling link and selecting one of the provided options |
 | Appointment | a suggestion that was accepted by the calendar owner |
 | Calendar Owner | Registered user that uses Kalle invite people |
