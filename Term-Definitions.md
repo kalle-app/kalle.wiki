@@ -13,7 +13,7 @@
 | Time Slot | An time period (its duration, e.g. 30 min. is defined by the calendar owner) in which the calendar owner is available and that can be picked from an *invitee* to create as *appointment suggestion*. |
 | Unified Calendar | The combination of all *Connected Calendars* and the *Integrated Calendar*. |
 
-# Example of findin an Appointment
+# Example of finding an Appointment
 Alice wants to meet with Bob to talk about Goldfishes. For this purpose, she creates a *Meeting* in Kalle with the topic "Goldfish Update". She sends Bob the link to this *meeting* (kalle.app/alice/goldfish-updates).
 
 Bob opens the link and gets a lot of *time slots* displayed. He chooses one of them. With this he creates an *Appointment Suggestion*.
