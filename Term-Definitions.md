@@ -18,4 +18,4 @@ Alice wants to meet with Bob to talk about Goldfishes. For this purpose, she cre
 
 Bob opens the link and gets a lot of *time slots* displayed in wich Alice is available. He chooses one of them. With this he creates an *Appointment Suggestion*.
 
-Alice receives an e-mail: "Bob has chosen an appointment". She clicks on "Confirm". This turns the *Appointment Suggestion* into an *Appointment* for the *meeting* called "Goldfish Update.
+Alice receives an e-mail: "Bob has chosen an appointment". She clicks on "Confirm". This turns the *Appointment Suggestion* into an *Appointment* for the *meeting* called "Goldfish Update".
