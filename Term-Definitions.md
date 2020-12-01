@@ -1,6 +1,6 @@
 | Term | Description |
 | - | - |
-| Appointment Suggestion | Created by going to the scheduling link and selecting one of the provided options |
+| Appointment Suggestion | Created by the Invitee, by opening the scheduling link and selecting one of the available timeslots. |
 | Appointment | a suggestion that was accepted by the calendar owner |
 | Calendar Owner | Registered user that uses Kalle invite people |
 | Connected Calendar | An external calendar, connected via CalDav / GCal / O365 / ... |
