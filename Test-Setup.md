@@ -14,3 +14,5 @@ These will automtically be started when you run `npm run dev`.
 * Baikal: Baikal is a lightweight CalDAV server. It contains a sample user john.doe with the password root. You can add it from the following url: http://localhost:5232/dav.php/calendars/john.doe/test
 
 * Nextcloud: Nextcloud also will host a CalDav calendar, which can be used for testing purposes
+
+* Mailhog is used to test whether emails are properly send
