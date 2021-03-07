@@ -5,7 +5,7 @@ Kalle is a **Appointment scheduling tool** that allows you to schedule an appoin
 
 ## Getting Started
 
-* **Hosted Version** We provide a hosted Version of Kalle on [Kalle.app](https://kalle.app/)
+* **Hosted Version** We provide a hosted Version of Kalle on [kalle.app](https://kalle.app/)
 * **Building** You can download our repo and follow the [Setup Guide](https://github.com/kalle-app/kalle/wiki/Setup)
 
 
